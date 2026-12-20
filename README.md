@@ -15,8 +15,8 @@ you search it to find one, fire it, and the tree deletes it.
 
 | Member | Role |
 |---|---|
-|  | Game producer / team leader |
-| Brayl | Lead game programmer |
+| Brayl | Game producer / team leader |
+|  | Lead game programmer |
 |  | Gameplay and logic programmer |
 |  | Game designer and writer |
 |  | QA tester and documentation lead |
