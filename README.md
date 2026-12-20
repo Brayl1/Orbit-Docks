@@ -15,11 +15,11 @@ you search it to find one, fire it, and the tree deletes it.
 
 | Member | Role |
 |---|---|
-| _(name)_ | Game producer / team leader |
-| _(name)_ | Lead game programmer |
-| _(name)_ | Gameplay and logic programmer |
-| _(name)_ | Game designer and writer |
-| _(name)_ | QA tester and documentation lead |
+|  | Game producer / team leader |
+| Brayl | Lead game programmer |
+|  | Gameplay and logic programmer |
+|  | Game designer and writer |
+|  | QA tester and documentation lead |
 
 Who did what, with evidence, is in [contributions.md](contributions.md).
 
